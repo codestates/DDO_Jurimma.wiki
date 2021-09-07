@@ -9,8 +9,8 @@
   - Wireframe
   - API Docs
   - Flow Chart
-    - Client
-    - Server
+    - Front-End
+    - Back-End
     - Deploy
 
 - **기술 레퍼런스**

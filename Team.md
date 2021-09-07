@@ -1,4 +1,4 @@
-# Team HomoLudens
+# Team HomeLudens
 
 |  이름  |   직책   |   역할    |
 | :----: | :------: | :-------: |

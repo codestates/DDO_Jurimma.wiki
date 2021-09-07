@@ -1,4 +1,4 @@
-# Team Sapiens
+# Team HomoLudens
 
 |  이름  |   직책   |   역할    |
 | :----: | :------: | :-------: |

@@ -96,7 +96,7 @@
   <a href="https://github.com/minjman2659"><img src="https://img.shields.io/badge/minjman2659-181717?style=flat-square&logo=github&logoColor=white&link=https://github.com/minjman2659"/></a>
 
  - **Position**: Back-End
- - Stack: NODE js, EXPRESS
+
 </div>
 </details>
 
@@ -106,7 +106,7 @@
   <a href="https://github.com/Youngseo-kangg"><img src="https://img.shields.io/badge/Youngseo%2D%2Dkangg-181717?style=flat-square&logo=github&logoColor=white&link=https://github.com/Youngseo-kangg"/></a>
 
  - **Position**: Front-End
- - Stack: React-Hooks, React-Router-Dom, React
+
 </div>
 
 </details>
@@ -116,7 +116,7 @@
   <a href="https://github.com/mniYUNSU"><img src="https://img.shields.io/badge/mniYUNSU-181717?style=flat-square&logo=github&logoColor=white&link=https://github.com/mniYUNSU"/></a>
 
  - **Position**: Back-End / Deploy
- - Stack: NODE js, EXPRESS
+
 </div>
 
 </details>
@@ -126,8 +126,7 @@
   <a href="https://github.com/Lee-Na-eun"><img src="https://img.shields.io/badge/Lee%2D%2DNa%2D%2Deun-181717?style=flat-square&logo=github&logoColor=white&link=https://github.com/Lee-Na-eun"/></a>
 
  - **Position**: Front-End
- - Stack: React-Hooks, React-Router-Dom, React
-</div>
+ </div>
 </details>
 
 

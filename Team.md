@@ -48,11 +48,10 @@
  
  < 개발 규칙 >
  - PR 형식
-   [Client] / #N / 파일이름 : 변경내용 ([Client] / #10 / App.js : 로그인 상태추가)
+   - [Client] / #N / 파일이름 : 변경내용 ([Client] / #10 / App.js : 로그인 상태추가)
  
  - Commit message 형식 
-   
-  ` ([Client] 파일명 : 내용)`
+   - ` ([Client] 파일명 : 내용)`
  
  - Issue 형식
 

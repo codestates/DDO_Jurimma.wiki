@@ -2,12 +2,14 @@
   
 ![header](https://capsule-render.vercel.app/api?type=waving&color=timeGradient&height=200&section=header&text=안녕하세요!%20Jurimma입니다!%20만반잘부~%20🙌&fontSize=36&fontAlign=50&fontAlignY=40)
 
-# 🏇 Project 2
+# Project 2 : 이름
+
+프로젝트 소개글
 
 
+# 🤹 Team HomeLudens 🤹
 
-# 👫 Team HomeLudens 👫
-
+팀 명 선정 이유 간략히 소개
 
 |  이름  |   직책   |   역할    |                                                                                                  Github                                                                                                   |
 | :----: | :------: | :-------: | :-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------: |
@@ -19,6 +21,8 @@
 ## 🔧 사용 기술 🔧
 
 ### 🙉 Front-End 🙉
+
+사용할 기술들 넣기
 
 <img src="https://img.shields.io/badge/HTML-E34F26?style=flat-square&logo=html5&logoColor=white"/></a>
 <img src="https://img.shields.io/badge/CSS-1572B6?style=flat-square&logo=css3&logoColor=white"/></a>
@@ -32,6 +36,10 @@
 
 ### 🙈 Back-End 🙈
 
+
+사용할 기술들 넣기
+
+
 <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white"/></a>
 <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white"/></a>
 <img src="https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white"/></a>
@@ -43,6 +51,16 @@
 <img src="https://img.shields.io/badge/AES256-003A70?style=flat-square&logo=node.js&logoColor=white"/></a>
 
 # 📚 Wiki 📚
+
+위키 홈 링크 
+
+와이어프레임
+
+플로우 차트
+
+API 문서
+
+링크들 넣기 
 
 
 ![footer](https://capsule-render.vercel.app/api?type=waving&color=timeGradient&height=170&section=footer&reversal=true&fontSize=26&fontAlign=85&animation=twinkling&fontAlignY=70&text=또%20오세요!)

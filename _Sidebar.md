@@ -1,8 +1,8 @@
-- 홈
+- [홈](https://github.com/codestates/DDO_Jurimma/wiki)
 - 팀
-  - Members
-  - Team Rule
-  - Worklog
+  - [Members](https://github.com/codestates/DDO_Jurimma/wiki/Team#team-HomeLudens)
+  - [Team Rule](https://github.com/codestates/DDO_Jurimma/wiki/Team#team-rule)
+  - [Worklog](https://github.com/codestates/DDO_Jurimma/wiki/Team#worklog)
 - 기획
   - Requirements
   - DB Schema

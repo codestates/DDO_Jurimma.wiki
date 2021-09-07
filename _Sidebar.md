@@ -4,7 +4,7 @@
   - [Team Rule](https://github.com/codestates/DDO_Jurimma/wiki/Team#team-rule)
   - [Worklog](https://github.com/codestates/DDO_Jurimma/wiki/Team#worklog-%EC%88%98%EC%A0%95-%ED%95%84%EC%9A%94)
 - **기획**
-  - Requirements
+  - [Requirements](https://github.com/codestates/DDO_Jurimma/wiki/Requirements)
   - DB Schema
   - Wireframe
   - API Docs

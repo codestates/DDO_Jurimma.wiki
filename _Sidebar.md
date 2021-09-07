@@ -1,6 +1,6 @@
 - [홈](https://github.com/codestates/DDO_Jurimma/wiki)
 - 팀
-  - [Members](https://github.com/codestates/DDO_Jurimma/wiki/Team#team-HomeLudens)
+  - [Members](https://github.com/codestates/DDO_Jurimma/wiki/Team#team-homeludens)
   - [Team Rule](https://github.com/codestates/DDO_Jurimma/wiki/Team#team-rule)
   - [Worklog](https://github.com/codestates/DDO_Jurimma/wiki/Team#worklog)
 - 기획

@@ -71,7 +71,7 @@
 
 [**Wiki Home**](https://github.com/codestates/DDO_Jurimma/wiki) 
 
-와이어프레임
+[**Wireframe**](https://github.com/codestates/DDO_Jurimma/wiki/Wireframe)
 
 플로우 차트
 

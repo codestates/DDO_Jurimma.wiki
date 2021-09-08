@@ -6,7 +6,7 @@
 - **기획**
   - [Requirements](https://github.com/codestates/DDO_Jurimma/wiki/Requirements)
   - DB Schema
-  - Wireframe
+  - [Wireframe](https://github.com/codestates/DDO_Jurimma/wiki/Wireframe)
   - API Docs
   - Flow Chart
     - Front-End

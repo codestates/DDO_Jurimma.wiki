@@ -1,4 +1,4 @@
-# Team HomeLudens
+# 👫 Team HomeLudens
 
 |  이름  |   직책   |   역할    |GitHub| 담당 영역 | 추가 기술 스택 |
 | :----: | :------: | :-------: |:--:|:--:|:--:|
@@ -10,7 +10,7 @@
 
 
 
-# Team Rule
+# 🙏 Team Rule
 
 < 생활패턴 >
 
@@ -87,7 +87,7 @@
 
 
 
-# Worklog (수정 필요)
+# 🏃 Worklog (수정 필요)
 
 
 <details>

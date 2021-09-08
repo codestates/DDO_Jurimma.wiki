@@ -1,3 +1,3 @@
 # 🔮 DB Schema
 
-![](https://www.notion.so/minjman2659/3f939c8ccae24c8eaeda89ee8452584d#d28295924dc74718b1c01b41b94f107d)
+![](https://media.discordapp.net/attachments/878131406176403479/885190387583549480/unknown.png?width=1032&height=557)

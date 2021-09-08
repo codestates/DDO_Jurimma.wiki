@@ -2,7 +2,7 @@
   
 ![header](https://capsule-render.vercel.app/api?type=waving&color=timeGradient&height=200&section=header&text=💎%20DDO%20Jurimma%20💎&fontSize=50&fontAlign=50&fontAlignY=35&desc=FINAL%20PROJECT&animation=scaleIn&descAlignY=53&descAlign=50)
 
-<img src="https://cdn.discordapp.com/attachments/878131777485565993/882832763852558366/jurimma_logo_sigcol_circle.png" width=320 height=230>
+<img src="https://cdn.discordapp.com/attachments/878131777485565993/885145910672261130/DDO_Jurimmablack.png" width=200 height=200>
 
 > **별다줄** : 별걸 다 줄인다. 의 줄임말입니다.
 

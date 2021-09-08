@@ -69,15 +69,13 @@
 
 # 📚 Wiki 📚
 
-[**Wiki Home**](https://github.com/codestates/DDO_Jurimma/wiki) 
+[**💎 Wiki Home**](https://github.com/codestates/DDO_Jurimma/wiki) 
 
-[**Wireframe**](https://github.com/codestates/DDO_Jurimma/wiki/Wireframe)
+[**🎨 Wireframe**](https://github.com/codestates/DDO_Jurimma/wiki/Wireframe)
 
-[**Flow Chart**](https://github.com/codestates/DDO_Jurimma/wiki/Flow-Chart)
+[**🌀 Flow Chart**](https://github.com/codestates/DDO_Jurimma/wiki/Flow-Chart)
 
-API 문서
-
-링크들 넣기 
+**📑 API Document**
 
 
 ![footer](https://capsule-render.vercel.app/api?type=waving&color=timeGradient&height=170&section=footer&reversal=true&fontSize=26&fontAlign=85&animation=twinkling&fontAlignY=70&text=Thank%20You!%20🙏)

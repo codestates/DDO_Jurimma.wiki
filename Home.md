@@ -2,8 +2,6 @@
   
 ![header](https://capsule-render.vercel.app/api?type=waving&color=timeGradient&height=200&section=header&text=🤹%20DDO%20Jurimma%20🤹&fontSize=36&fontAlign=50&fontAlignY=35&desc=💎%20FINAL%20PROJECT%20💎&animation=scaleIn&descAlignY=53&descAlign=50)
 
-# Project 2 : 이름
-
 프로젝트 소개글
 
 

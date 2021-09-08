@@ -69,7 +69,7 @@
 
 # 📚 Wiki 📚
 
-[**WIKI Home**](https://github.com/codestates/DDO_Jurimma/wiki) 
+[**Wiki Home**](https://github.com/codestates/DDO_Jurimma/wiki) 
 
 와이어프레임
 

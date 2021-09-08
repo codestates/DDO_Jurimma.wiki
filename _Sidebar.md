@@ -8,9 +8,7 @@
   - DB Schema
   - [Wireframe](https://github.com/codestates/DDO_Jurimma/wiki/Wireframe)
   - API Docs
-  - Flow Chart
-    - Front-End
-    - Back-End
-    - Deploy
+  - [Feature Flow](https://github.com/codestates/DDO_Jurimma/wiki/Feature-Flow)
+  - System Architecture
 
 - **기술 레퍼런스**

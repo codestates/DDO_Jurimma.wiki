@@ -1,6 +1,6 @@
 <div align="center">
   
-![header](https://capsule-render.vercel.app/api?type=waving&color=timeGradient&height=200&section=header&text=💎%20DDO%20Jurimma%20💎&fontSize=40&fontAlign=50&fontAlignY=35&desc=FINAL%20PROJECT&animation=scaleIn&descAlignY=53&descAlign=50)
+![header](https://capsule-render.vercel.app/api?type=waving&color=timeGradient&height=200&section=header&text=💎%20DDO%20Jurimma%20💎&fontSize=50&fontAlign=50&fontAlignY=35&desc=FINAL%20PROJECT&animation=scaleIn&descAlignY=53&descAlign=50)
 
 <img src="https://cdn.discordapp.com/attachments/878131777485565993/882832763852558366/jurimma_logo_sigcol_circle.png" width=320 height=230>
 

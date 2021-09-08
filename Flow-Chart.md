@@ -1,4 +1,8 @@
-# **Component Architecture 바로가기**
+# **🎏 Component Architecture**
+
+![](https://cdn.discordapp.com/attachments/878131406176403479/885079628660744192/componentArchitecture.png)
+
+
 
 # [**🙉 Client Flow 바로가기**](https://www.figma.com/file/O51ZS7PsnghyjtZkEQTSR5/FlowChart?node-id=7%3A220)
 

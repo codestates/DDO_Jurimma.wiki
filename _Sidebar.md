@@ -1,17 +1,17 @@
 - [**홈**](https://github.com/codestates/DDO_Jurimma/wiki)
 - **팀**
-  - [Members](https://github.com/codestates/DDO_Jurimma/wiki/Team#team-homeludens)
+  - [👫 Members](https://github.com/codestates/DDO_Jurimma/wiki/Team#team-homeludens)
   - [Team Rule](https://github.com/codestates/DDO_Jurimma/wiki/Team#team-rule)
   - [Worklog](https://github.com/codestates/DDO_Jurimma/wiki/Team#worklog-%EC%88%98%EC%A0%95-%ED%95%84%EC%9A%94)
 - **기획**
   - [Requirements](https://github.com/codestates/DDO_Jurimma/wiki/Requirements)
   - DB Schema
-  - [Wireframe](https://github.com/codestates/DDO_Jurimma/wiki/Wireframe)
-  - API Docs
+  - [📰 Wireframe](https://github.com/codestates/DDO_Jurimma/wiki/Wireframe)
+  - 📑 API Docs
   - **Flow Chart**
-    - Component Architecture
-    - [Client](https://github.com/codestates/DDO_Jurimma/wiki/Flow-Chart#-client-flow-%EB%B0%94%EB%A1%9C%EA%B0%80%EA%B8%B0)
-    - Server
+    - 🔗 Component Architecture
+    - [🌀 Client](https://github.com/codestates/DDO_Jurimma/wiki/Flow-Chart#-client-flow-%EB%B0%94%EB%A1%9C%EA%B0%80%EA%B8%B0)
+    - 💻 Server
     - Deploy
   - System Architecture
 

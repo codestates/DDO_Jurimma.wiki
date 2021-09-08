@@ -8,7 +8,7 @@
   - DB Schema
   - [Wireframe](https://github.com/codestates/DDO_Jurimma/wiki/Wireframe)
   - API Docs
-  - Flow Chart
+  - **Flow Chart**
     - Component Architecture
     - [Client](https://github.com/codestates/DDO_Jurimma/wiki/Flow-Chart#-client-flow-%EB%B0%94%EB%A1%9C%EA%B0%80%EA%B8%B0)
     - Server

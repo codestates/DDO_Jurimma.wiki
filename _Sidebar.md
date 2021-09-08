@@ -5,7 +5,7 @@
   - [🏃 Worklog](https://github.com/codestates/DDO_Jurimma/wiki/Team#worklog-%EC%88%98%EC%A0%95-%ED%95%84%EC%9A%94)
 - **💡 PLANNING**
   - [🚀 Requirements](https://github.com/codestates/DDO_Jurimma/wiki/Requirements)
-  - 🔮 DB Schema
+  - 🔮 [DB Schema](https://github.com/codestates/DDO_Jurimma/wiki/DB-Schema)
   - [🎨 Wireframe](https://github.com/codestates/DDO_Jurimma/wiki/Wireframe)
   - 📑 API Docs
   - **🌀 Flow Chart**

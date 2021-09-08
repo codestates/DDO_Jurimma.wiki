@@ -1,6 +1,6 @@
 <div align="center">
   
-![header](https://capsule-render.vercel.app/api?type=waving&color=timeGradient&height=200&section=header&text=안녕하세요!%20Jurimma입니다!%20만반잘부~%20🙌&fontSize=36&fontAlign=50&fontAlignY=40)
+![header](https://capsule-render.vercel.app/api?type=waving&color=timeGradient&height=200&section=header&text=🤹%20DDO%20Jurimma%20🤹&fontSize=36&fontAlign=50&fontAlignY=35&desc=💎%20FINAL%20PROJECT%20💎&animation=scaleIn&descAlignY=53&descAlign=50)
 
 # Project 2 : 이름
 
@@ -63,6 +63,6 @@ API 문서
 링크들 넣기 
 
 
-![footer](https://capsule-render.vercel.app/api?type=waving&color=timeGradient&height=170&section=footer&reversal=true&fontSize=26&fontAlign=85&animation=twinkling&fontAlignY=70&text=또%20오세요!)
+![footer](https://capsule-render.vercel.app/api?type=waving&color=timeGradient&height=170&section=footer&reversal=true&fontSize=26&fontAlign=85&animation=twinkling&fontAlignY=70&text=Thank%20You!%20🙏)
 
 </div>

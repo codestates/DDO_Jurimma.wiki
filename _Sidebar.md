@@ -9,7 +9,7 @@
   - [🎨 Wireframe](https://github.com/codestates/DDO_Jurimma/wiki/Wireframe)
   - 📑 API Docs
   - **🌀 Flow Chart**
-    - 🎏 Component Architecture
+    - [🎏 Component Architecture](https://github.com/codestates/DDO_Jurimma/wiki/Flow-Chart#-component-architecture)
     - [🙉 Client](https://github.com/codestates/DDO_Jurimma/wiki/Flow-Chart#-client-flow-%EB%B0%94%EB%A1%9C%EA%B0%80%EA%B8%B0)
     - 🙈 Server
     - 💻 Deploy

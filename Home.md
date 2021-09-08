@@ -73,7 +73,7 @@
 
 [**Wireframe**](https://github.com/codestates/DDO_Jurimma/wiki/Wireframe)
 
-[**Feature Flow**](https://github.com/codestates/DDO_Jurimma/wiki/Feature-Flow)
+[**Flow Chart**](https://github.com/codestates/DDO_Jurimma/wiki/Flow-Chart)
 
 API 문서
 

@@ -1,6 +1,6 @@
 # **🎏 Component Architecture**
 
-![](https://cdn.discordapp.com/attachments/878131406176403479/885079628660744192/componentArchitecture.png)
+![](https://media.discordapp.net/attachments/878133873291182107/885331174363373638/componentGraph.png?width=991&height=557)
 
 
 

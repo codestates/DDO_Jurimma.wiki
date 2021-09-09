@@ -13,6 +13,6 @@
 
 ![](https://cdn.discordapp.com/attachments/878131406176403479/885340744607494224/serverflow.png)
 
-# [**Deploy Flow 바로가기**](https://miro.com/app/board/o9J_l0he9qA=/)
+# [**💻 Deploy Flow 바로가기**](https://miro.com/app/board/o9J_l0he9qA=/)
 
 ![](https://cdn.discordapp.com/attachments/878131406176403479/885342194909720596/deploy.png)

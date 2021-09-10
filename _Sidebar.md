@@ -14,4 +14,4 @@
     - [🙈 Server](https://github.com/codestates/DDO_Jurimma/wiki/Flow-Chart#-server-flow-%EB%B0%94%EB%A1%9C%EA%B0%80%EA%B8%B0)
     - [💻 Deploy](https://github.com/codestates/DDO_Jurimma/wiki/Flow-Chart#-deploy-flow-%EB%B0%94%EB%A1%9C%EA%B0%80%EA%B8%B0)
 
-- **📜 TECH REFERENCE**
+- [**📜 TECH REFERENCE**](https://github.com/codestates/DDO_Jurimma/wiki/Tech-References)

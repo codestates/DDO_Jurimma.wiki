@@ -63,7 +63,7 @@
 
 [**🌀 Flow Chart**](https://github.com/codestates/DDO_Jurimma/wiki/Flow-Chart)
 
-**📑 API Document**
+[**📑 API Document**](https://github.com/codestates/DDO_Jurimma/wiki/API-Docs)
 
 
 ![footer](https://capsule-render.vercel.app/api?type=waving&color=timeGradient&height=170&section=footer&reversal=true&fontSize=26&fontAlign=85&animation=twinkling&fontAlignY=70&text=Thank%20You!%20🙏)

@@ -9,5 +9,6 @@
 |Node Mailer|[공식문서](https://nodemailer.com/about/)|
 |한글 URL 파라미터 사용방법|[블로그](https://falaner.tistory.com/55)|
 |Web의 JS와 Server의 JS간의 차이점(Node.js)|[블로그](https://m.blog.naver.com/PostView.naver?isHttpsRedirect=true&blogId=magnking&logNo=221039010866)|
+|Node Mailer example|[블로그](https://velog.io/@tkdfo93/Email-%EC%9D%B8%EC%A6%9D-%EA%B5%AC%ED%98%84-Final-Project-Skill)|
 
 </div>

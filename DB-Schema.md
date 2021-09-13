@@ -1,3 +1,3 @@
-# 🔮 DB Schema
+# 🔮 DB Schema(https://dbdiagram.io/d/612483e16dc2bb6073b84336)
 
-![](https://media.discordapp.net/attachments/880435687357300747/885779633147105280/unknown.png?width=1000&height=557)
+![](https://media.discordapp.net/attachments/878131406176403479/886790289673568306/unknown.png?width=1012&height=557)

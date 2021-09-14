@@ -11,7 +11,7 @@
 
 # [**🙈 Server Flow 바로가기**](https://miro.com/app/board/o9J_l0qGctQ=/)
 
-![](https://cdn.discordapp.com/attachments/878131722296918017/887276190921023488/unknown.png)
+![](https://cdn.discordapp.com/attachments/878131722296918017/887276641250836510/unknown.png)
 
 # [**💻 Deploy Flow 바로가기**](https://miro.com/app/board/o9J_l0he9qA=/)
 

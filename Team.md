@@ -116,6 +116,7 @@
   <a href="https://github.com/mniYUNSU"><img src="https://img.shields.io/badge/mniYUNSU-181717?style=flat-square&logo=github&logoColor=white&link=https://github.com/mniYUNSU"/></a>
 
  - **Position**: Back-End / Deploy
+ - **Worklog**: 회원가입 시 이메일 인증 구현 - Nodemailer
 
 </div>
 

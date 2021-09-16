@@ -11,5 +11,8 @@
 |Web의 JS와 Server의 JS간의 차이점(Node.js)|[블로그](https://m.blog.naver.com/PostView.naver?isHttpsRedirect=true&blogId=magnking&logNo=221039010866)|
 |Node Mailer example|[블로그](https://velog.io/@tkdfo93/Email-%EC%9D%B8%EC%A6%9D-%EA%B5%AC%ED%98%84-Final-Project-Skill)|
 |Throttling & Debouncing|[블로그](https://www.zerocho.com/category/JavaScript/post/59a8e9cb15ac0000182794fa)|
+|실시간 검색어 구현 방법|[블로그](https://haranglog.tistory.com/10)|
+|setInterval을 React에서 사용하려면?|[블로그](https://velog.io/@jakeseo_me/%EB%B2%88%EC%97%AD-%EB%A6%AC%EC%95%A1%ED%8A%B8-%ED%9B%85%EC%8A%A4-%EC%BB%B4%ED%8F%AC%EB%84%8C%ED%8A%B8%EC%97%90%EC%84%9C-setInterval-%EC%82%AC%EC%9A%A9-%EC%8B%9C%EC%9D%98-%EB%AC%B8%EC%A0%9C%EC%A0%90)|
+
 
 </div>

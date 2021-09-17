@@ -1,8 +1,9 @@
 - [**💎 HOME**](https://github.com/codestates/DDO_Jurimma/wiki)
 - **👪 TEAM**
   - [👫 Members](https://github.com/codestates/DDO_Jurimma/wiki/Team#-team-homeludens)
+  - [💪 Stack](https://github.com/codestates/DDO_Jurimma/wiki/Team#-stack)
   - [🙏 Team Rule](https://github.com/codestates/DDO_Jurimma/wiki/Team#-team-rule)
-  - [🏃 Worklog](https://github.com/codestates/DDO_Jurimma/wiki/Team#-worklog)
+
 - **💡 PLANNING**
   - [🚀 Requirements](https://github.com/codestates/DDO_Jurimma/wiki/Requirements)
   - 🔮 [DB Schema](https://github.com/codestates/DDO_Jurimma/wiki/DB-Schema)

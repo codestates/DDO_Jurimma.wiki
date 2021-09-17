@@ -7,6 +7,10 @@
 | 이나은 |   팀원   | Front-End | <a href="https://github.com/Lee-Na-eun"><img src="https://img.shields.io/badge/Lee%2D%2DNa%2D%2Deun-181717?style=flat-square&logo=github&logoColor=white&link=https://github.com/Lee-Na-eun"/></a> | **UI / UX Design** | 예) node.js / next.js |
 | 배윤수 |   팀원   | Back-End  | <a href="https://github.com/mniYUNSU"><img src="https://img.shields.io/badge/mniYUNSU-181717?style=flat-square&logo=github&logoColor=white&link=https://github.com/mniYUNSU"/></a> | **Deploy** | 예) node.js / next.js |
 
+## 💪 STACK
+
+![](https://cdn.discordapp.com/attachments/878131722296918017/888335434189504563/unknown.png)
+
 
 
 
@@ -85,50 +89,6 @@
    
  - Prettier 사용 통일
 
-
-
-# 🏃 Worklog 
-
-
-<details>
-<summary>김민재</summary>
-<div markdown="1">       
-  <a href="https://github.com/minjman2659"><img src="https://img.shields.io/badge/minjman2659-181717?style=flat-square&logo=github&logoColor=white&link=https://github.com/minjman2659"/></a>
-
- - **Position**: Back-End
-
-</div>
-</details>
-
-<details>
-<summary>강영서</summary>
-<div markdown="2">       
-  <a href="https://github.com/Youngseo-kangg"><img src="https://img.shields.io/badge/Youngseo%2D%2Dkangg-181717?style=flat-square&logo=github&logoColor=white&link=https://github.com/Youngseo-kangg"/></a>
-
- - **Position**: Front-End
-
-</div>
-
-</details>
-<details>
-<summary>배윤수</summary>
-<div markdown="1">       
-  <a href="https://github.com/mniYUNSU"><img src="https://img.shields.io/badge/mniYUNSU-181717?style=flat-square&logo=github&logoColor=white&link=https://github.com/mniYUNSU"/></a>
-
- - **Position**: Back-End / Deploy
- - **Worklog**: 회원가입 시 이메일 인증 구현 - Nodemailer
-
-</div>
-
-</details>
-<details>
-<summary>이나은</summary>
-<div markdown="1">       
-  <a href="https://github.com/Lee-Na-eun"><img src="https://img.shields.io/badge/Lee%2D%2DNa%2D%2Deun-181717?style=flat-square&logo=github&logoColor=white&link=https://github.com/Lee-Na-eun"/></a>
-
- - **Position**: Front-End
- </div>
-</details>
 
 
 

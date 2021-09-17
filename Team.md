@@ -7,7 +7,7 @@
 | 이나은 |   팀원   | Front-End | <a href="https://github.com/Lee-Na-eun"><img src="https://img.shields.io/badge/Lee%2D%2DNa%2D%2Deun-181717?style=flat-square&logo=github&logoColor=white&link=https://github.com/Lee-Na-eun"/></a> | **UI / UX Design** | 예) node.js / next.js |
 | 배윤수 |   팀원   | Back-End  | <a href="https://github.com/mniYUNSU"><img src="https://img.shields.io/badge/mniYUNSU-181717?style=flat-square&logo=github&logoColor=white&link=https://github.com/mniYUNSU"/></a> | **Deploy** | 예) node.js / next.js |
 
-## 💪 STACK
+# 💪 STACK
 
 ![](https://cdn.discordapp.com/attachments/878131722296918017/888335434189504563/unknown.png)
 

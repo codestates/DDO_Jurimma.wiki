@@ -1,6 +1,6 @@
 ## [**🎨 Wireframe 바로가기**](https://www.figma.com/file/EaKnNB7OwUiHY9K2lZm0DA/DDO_Jurimma?node-id=0%3A1)
 
-![](https://cdn.discordapp.com/attachments/878131777485565993/887228447305396244/DDO_Wireframe.png)
+![](https://cdn.discordapp.com/attachments/878133873291182107/889379906612494366/wireframe_.png)
 
 **랜딩 페이지**
 - 우리 서비스가 어떤 서비스인지 소개하는 페이지

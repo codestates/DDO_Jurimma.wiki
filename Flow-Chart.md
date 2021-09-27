@@ -1,7 +1,6 @@
 # **🎏 Component Architecture**
 
-![](https://media.discordapp.net/attachments/878133873291182107/885331174363373638/componentGraph.png?width=991&height=557)
-
+![](https://cdn.discordapp.com/attachments/878131777485565993/891941916298588190/componentGraph.png?width=991&height=557)
 
 
 # [**🙉 Client Flow 바로가기**](https://www.figma.com/file/O51ZS7PsnghyjtZkEQTSR5/FlowChart?node-id=7%3A220)

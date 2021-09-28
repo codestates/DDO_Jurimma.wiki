@@ -16,5 +16,6 @@
 |무한 스크롤 구현 방법|[블로그](https://ha-young.github.io/2021/frontend/infinite-scroll/) <br> [블로그](https://upmostly.com/tutorials/build-an-infinite-scroll-component-in-react-using-react-hooks) <br> [블로그](https://heropy.blog/2019/10/27/intersection-observer/) <br> [블로그](https://velog.io/@doondoony/IntersectionObserver#-references)
 |gitignore를 적용하기 전에 push한 파일 지우는 방법|[GitHub Gist](https://gist.github.com/qkreltms/28e500baf7a0cbd81e8ea5ccca6e8cbc) <br> [블로그](https://coding-groot.tistory.com/59) |
 reduce 함수 초기값 설정 | [블로그](https://nookpi.tistory.com/73) |
+로그인 상태 유지하기 _ Redux-persist 사용방법 | [공식문서](https://www.npmjs.com/package/redux-persist) <br> [블로그](https://kyounghwan01.github.io/blog/React/redux/redux-persist/) |
 
 </div>

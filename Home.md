@@ -55,7 +55,7 @@
 <img src="https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=Amazon AWS&logoColor=white"/></a>
 <img src="https://img.shields.io/badge/AES256-003A70?style=flat-square&logo=node.js&logoColor=white"/></a>
 
-![](https://cdn.discordapp.com/attachments/878131722296918017/888335434189504563/unknown.png)
+![](https://cdn.discordapp.com/attachments/878131722296918017/892270332168269864/cf.png)
 
 # 📚 Wiki 📚
 

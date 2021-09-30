@@ -17,5 +17,6 @@
 |gitignore를 적용하기 전에 push한 파일 지우는 방법|[GitHub Gist](https://gist.github.com/qkreltms/28e500baf7a0cbd81e8ea5ccca6e8cbc) <br> [블로그](https://coding-groot.tistory.com/59) |
 reduce 함수 초기값 설정 | [블로그](https://nookpi.tistory.com/73) |
 로그인 상태 유지하기 _ Redux-persist 사용방법 | [공식문서](https://www.npmjs.com/package/redux-persist) <br> [블로그](https://kyounghwan01.github.io/blog/React/redux/redux-persist/) |
+음성인식 기능 구현 | [블로그](https://merrily-code.tistory.com/61) <br> [유튜브](https://www.youtube.com/watch?v=VqkStp6kOSA) |
 
 </div>

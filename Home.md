@@ -43,7 +43,7 @@
 <img src="https://img.shields.io/badge/Axios-0088CC?style=flat-square&logo=node.js&logoColor=white"/></a>
 <img src="https://img.shields.io/badge/Redux-764ABC?style=flat-square&logo=Redux&logoColor=white"/></a>
 <img src="https://img.shields.io/badge/Redux Persist-764ABC?style=flat-square&logo=Redux&logoColor=white"/></a>
-<img src="https://img.shields.io/badge/AOS-F36D00?style=flat-square&logo=JavaScript&logoColor=white"/></a>
+<img src="https://img.shields.io/badge/AOS.js-F36D00?style=flat-square&logo=JavaScript&logoColor=white"/></a>
 
 ### 🙈 Back-End 🙈
 

@@ -18,5 +18,6 @@
 reduce 함수 초기값 설정 | [블로그](https://nookpi.tistory.com/73) |
 로그인 상태 유지하기 _ Redux-persist 사용방법 | [공식문서](https://www.npmjs.com/package/redux-persist) <br> [블로그](https://kyounghwan01.github.io/blog/React/redux/redux-persist/) |
 음성인식 기능 구현 | [깃헙 라이브러리](https://github.com/MikeyParton/react-speech-kit#install) <br> [블로그](https://merrily-code.tistory.com/61) <br> [유튜브](https://www.youtube.com/watch?v=VqkStp6kOSA) |
+gitignore 관리의 중요성 | [뉴스 기사](https://www.zdnet.com/article/botnets-have-been-silently-mass-scanning-the-internet-for-unsecured-env-files/)|
 
 </div>

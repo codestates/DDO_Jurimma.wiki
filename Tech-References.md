@@ -20,6 +20,6 @@ reduce 함수 초기값 설정 | [블로그](https://nookpi.tistory.com/73) |
 음성인식 기능 구현 | [깃헙 라이브러리](https://github.com/MikeyParton/react-speech-kit#install) <br> [블로그](https://merrily-code.tistory.com/61) <br> [유튜브](https://www.youtube.com/watch?v=VqkStp6kOSA) |
 gitignore 관리의 중요성 | [뉴스 기사](https://www.zdnet.com/article/botnets-have-been-silently-mass-scanning-the-internet-for-unsecured-env-files/) <br> [gitignore 템플릿 생성 사이트](https://www.toptal.com/developers/gitignore)|
 EC2 포트 포워딩 | [블로그](https://m.blog.naver.com/PostView.naver?isHttpsRedirect=true&blogId=awesomedev&logNo=220685623014)|
-DS_STORAGE가 무엇일까? | [블로그](https://velog.io/@cil05265/Git-Hub%EA%B9%83%ED%97%88%EB%B8%8C-.DSStore-%ED%8C%8C%EC%9D%BC-%EA%B0%9C%EB%85%90-%EB%B0%8F-%EC%82%AD%EC%A0%9C-%EB%B0%A9%EB%B2%95)|
+DS_STORE가 무엇일까? | [블로그](https://velog.io/@cil05265/Git-Hub%EA%B9%83%ED%97%88%EB%B8%8C-.DSStore-%ED%8C%8C%EC%9D%BC-%EA%B0%9C%EB%85%90-%EB%B0%8F-%EC%82%AD%EC%A0%9C-%EB%B0%A9%EB%B2%95)|
 
 </div>

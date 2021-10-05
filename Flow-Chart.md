@@ -14,4 +14,4 @@
 
 # [**💻 Deploy Flow 바로가기**](https://miro.com/app/board/o9J_l0he9qA=/)
 
-![](https://cdn.discordapp.com/attachments/878131406176403479/885342194909720596/deploy.png)
+![](https://cdn.discordapp.com/attachments/878131722296918017/894814784258723840/deployf.png)

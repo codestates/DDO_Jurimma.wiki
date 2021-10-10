@@ -67,7 +67,8 @@ _" 아만보, 오저치고, 알잘딱깔센 ..._ <br>_이게 도대체 무슨 �
 <img src="https://img.shields.io/badge/JWT-000000?style=flat-square&logo=json web tokens&logoColor=white"/></a>
 <img src="https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=Amazon AWS&logoColor=white"/></a>
 <img src="https://img.shields.io/badge/Multer S3-232F3E?style=flat-square&logo=Amazon AWS&logoColor=white"/></a>
-<img src="https://img.shields.io/badge/AES256-003A70?style=flat-square&logo=node.js&logoColor=white"/></a>
+<img src="https://img.shields.io/badge/CryptoJS-003A70?style=flat-square&logo=node.js&logoColor=white"/></a>
+<img src="https://img.shields.io/badge/Bcrypt-003A70?style=flat-square&logo=node.js&logoColor=white"/></a>
 
 ![](https://media.discordapp.net/attachments/880435687357300747/896794678895214592/unknown.png?width=848&height=549)
 

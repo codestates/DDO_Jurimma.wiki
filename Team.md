@@ -9,7 +9,7 @@
 
 # 💪 STACK
 
-![](https://media.discordapp.net/attachments/878131722296918017/892270332168269864/cf.png?width=858&height=549)
+![](https://media.discordapp.net/attachments/880435687357300747/896794678895214592/unknown.png?width=848&height=549)
 
 
 

@@ -1,2 +1,2 @@
-# [**📑 API Docs 바로가기**](https://ddo-jurimma-1.gitbook.io/ddo-jurimma/)
+# [**📑 API Docs 바로가기**](https://app.gitbook.com/o/8zylaauYMMgrNwsTba42/s/FI2qzLoN4x3EpxEwbkQi/)
 
